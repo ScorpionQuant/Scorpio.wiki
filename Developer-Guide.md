@@ -24,3 +24,12 @@ We assume working on master branch.
 `git pull --rebase upstream master`  
 4. sync forked repo with central repo  
 `git push origin master -f`  
+
+# Lifecycle Management
+
+## Maven Wrapper
+Refer to [Maven Wrapper](https://github.com/takari/maven-wrapper) for detailed usage.
+
+Basic commands  
+`./mvnw clean install`  
+`./mvnw test -B`  
