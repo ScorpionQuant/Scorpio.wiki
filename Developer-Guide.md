@@ -10,3 +10,17 @@ Github provides three kinds of pull request, which are:
 * __*Allow rebase merging*__ - Add all commits from the head branch onto the base branch individually.
 
 For this project, we are applying the last option. The main reason is to make the commit history more clean and tidy.
+
+## Sync with Central Repo
+We assume working on master branch.
+1. add remote for your local repo  
+`git remote add origin git@github.com:elan2wang/Scorpio.git`  
+`git remote add upstream git@github.com:ScorpionQuant/Scorpio.git`  
+2. commit change to local repo  
+`git add [files]`  
+`git commit -m "commit message"`  
+`git push origin master`  
+3. initial pull request via Github, once merged  
+`git pull --rebase upstream master`  
+4. sync forked repo with central repo  
+`git push origin master -f`  
