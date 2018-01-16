@@ -7,6 +7,8 @@ CentOS 7.x
 > systemctl stop docker  
 > systemctl restart docker  
 > docker info  
+
+
 [使用docker-maven-plugin插件实现Docker构建并提交到私有仓库](https://www.jianshu.com/p/c435ea4c0cc0)  
 [用 Docker 构建、运行、发布一个 Spring Boot 应用](https://yq.aliyun.com/articles/47344?spm=5176.8091938.0.0.5851d392FrRUDe)  
 [Spring Boot with Docker](https://spring.io/guides/gs/spring-boot-docker/)  
