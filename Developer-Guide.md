@@ -7,7 +7,7 @@ Github provides three kinds of pull request, which are:
 * __Allow squash merging__ - Combine all commits from the head branch into a single commit in the base branch.
 * __Allow rebase merging__ - Add all commits from the head branch onto the base branch individually.
 
-For this project, we are applying the last option -- *rebase merge*. The main reason is to make the commit history more clean and tidy.
+For this project, we are applying the last option `-- rebase merge`. The main reason is to make the commit history more clean and tidy.
 
 ## Sync with Central Repo
 We assume working on master branch.
